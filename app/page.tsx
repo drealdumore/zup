@@ -138,7 +138,10 @@ export default function Home() {
       ctx.textAlign = "center";
       ctx.fillStyle = selectedColor;
 
-      ctx.font = `bold 120px ${selectedFont}`;
+      const titleSize = selectedFont === "Metro" ? 70 : 120;
+      const nameSize = selectedFont === "Metro" ? 60 : 80;
+      
+      ctx.font = `bold ${titleSize}px ${selectedFont}`;
       ctx.shadowColor = "rgba(0, 0, 0, 0.8)";
       ctx.shadowBlur = 15;
       ctx.shadowOffsetX = 3;
@@ -146,7 +149,7 @@ export default function Home() {
       ctx.fillText("Thank You", canvas.width / 2, 180);
 
       if (userName.trim()) {
-        ctx.font = `600 80px ${selectedFont}`;
+        ctx.font = `600 ${nameSize}px ${selectedFont}`;
         const capitalizedName = userName.charAt(0).toUpperCase() + userName.slice(1).toLowerCase();
         ctx.fillText(capitalizedName, canvas.width / 2, canvas.height - 120);
       }
@@ -179,7 +182,7 @@ export default function Home() {
       style={{ scrollBehavior: "smooth" }}
     >
       <main className="flex min-h-screen w-full max-w-3xl flex-col py-22 md:py-32 px-4 md:px-16 items-start">
-        <Pill color="blue">Thank You Card Generator</Pill>
+        <Pill color="gray">Thank You Card Generator</Pill>
         <h1 className="mx-auto max-w-4xl pt-4 text-3xl font-bold leading-tight text-black sm:text-4xl md:text-5xl">
           Create beautiful personalized thank you cards
         </h1>
