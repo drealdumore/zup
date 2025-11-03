@@ -72,7 +72,7 @@ export async function GET(request: Request) {
             regular: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
           },
           alt_description: "Beautiful landscape",
-          user: { name: "Demo User" },
+          user: { name: "Demo" },
           links: { download_location: "" }
         }
       ],
