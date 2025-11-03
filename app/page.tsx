@@ -268,23 +268,23 @@ export default function Home() {
         <div ref={customizeRef} className="pt-8 w-full">
           <Card>
             <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-4">
-              Customize Your Card
+              Customize Card
             </h4>
             <p className="mt-2 text-xs sm:text-sm text-gray-600">
-              Add your name, and download your custom card.
+              Add name, and download custom card.
             </p>
 
             <div className="space-y-4">
               <div>
                 <label className="text-xs sm:text-sm text-gray-800 font-semibold">
-                  Your Name
+                   Name
                 </label>
 
                 <input
                   type="text"
                   id="fullName"
                   className="outline-0 capitalize rounded-xl w-full p-2 border border-gray-200 focus:border-gray-300 transition-all duration-300"
-                  placeholder="Enter your name"
+                  placeholder="Enter name"
                   value={userName}
                   onChange={(e) => setUserName(e.target.value)}
                   required
@@ -342,7 +342,7 @@ export default function Home() {
                     Preview
                   </h4>
                   <p className="mt-2 text-xs sm:text-sm text-gray-600">
-                    Add your name, and download your custom card.
+                    Add name, and download custom card.
                   </p>
                 </div>
                 <div>
