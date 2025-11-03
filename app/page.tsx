@@ -178,12 +178,12 @@ export default function Home() {
 
   return (
     <div
-      className="flex min-h-screen flex-col items-center justify-center bg-zinc-50 font-sans"
+      className="flex min-h-screen flex-col items-center justify-center bg-zinc-50 font-dm-sans"
       style={{ scrollBehavior: "smooth" }}
     >
       <main className="flex min-h-screen w-full max-w-3xl flex-col py-22 md:py-32 px-4 md:px-16 items-start">
-        <Pill color="gray">Thank You Card Generator</Pill>
-        <h1 className="mx-auto max-w-4xl pt-4 text-3xl font-bold leading-tight text-black sm:text-4xl md:text-5xl">
+        <Pill color="black">Thank You Card Generator</Pill>
+        <h1 className="max-w-4xl pt-4 text-3xl font-bold leading-tight font-instrument-serif text-black sm:text-4xl md:text-5xl">
           Create beautiful personalized thank you cards
         </h1>
 
