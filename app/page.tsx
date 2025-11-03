@@ -180,7 +180,7 @@ export default function Home() {
     >
       <main className="flex min-h-screen w-full max-w-3xl flex-col py-22 md:py-32 px-4 md:px-16 items-start">
         <Pill color="blue">Thank You Card Generator</Pill>
-        <h1 className="mx-auto max-w-4xl pt-4 text-3xl font-bold leading-tight text-black sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
+        <h1 className="mx-auto max-w-4xl pt-4 text-3xl font-bold leading-tight text-black sm:text-4xl md:text-5xl">
           Create beautiful personalized thank you cards
         </h1>
 
