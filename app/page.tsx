@@ -14,12 +14,12 @@ import {
 } from "../lib/unsplash";
 
 const FONTS = [
-  { name: "Playfair Display", value: "Playfair Display, serif" },
-  { name: "Montserrat", value: "Montserrat, sans-serif" },
-  { name: "Dancing Script", value: "Dancing Script, cursive" },
-  { name: "Raleway", value: "Raleway, sans-serif" },
-  { name: "Pacifico", value: "Pacifico, cursive" },
-  { name: "Roboto", value: "Roboto, sans-serif" },
+  { name: "Blanka", value: "Blanka" },
+  { name: "Bodar", value: "Bodar" },
+  { name: "DM Sans", value: "DM Sans" },
+  { name: "Instrument Serif", value: "Instrument Serif" },
+  { name: "Metro", value: "Metro" },
+  { name: "Arial", value: "Arial, sans-serif" },
 ];
 
 const COLORS = [
@@ -138,17 +138,17 @@ export default function Home() {
       ctx.textAlign = "center";
       ctx.fillStyle = selectedColor;
 
-      ctx.font = `bold 80px ${selectedFont}`;
+      ctx.font = `bold 120px ${selectedFont}`;
       ctx.shadowColor = "rgba(0, 0, 0, 0.8)";
       ctx.shadowBlur = 15;
       ctx.shadowOffsetX = 3;
       ctx.shadowOffsetY = 3;
-      ctx.fillText("Thank You", canvas.width / 2, 120);
+      ctx.fillText("Thank You", canvas.width / 2, 180);
 
       if (userName.trim()) {
-        ctx.font = `600 60px ${selectedFont}`;
+        ctx.font = `600 80px ${selectedFont}`;
         const capitalizedName = userName.charAt(0).toUpperCase() + userName.slice(1).toLowerCase();
-        ctx.fillText(capitalizedName, canvas.width / 2, canvas.height - 80);
+        ctx.fillText(capitalizedName, canvas.width / 2, canvas.height - 120);
       }
 
       setCardReady(true);

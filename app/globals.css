@@ -1,6 +1,31 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@font-face {
+  font-family: 'Blanka';
+  src: url('/fonts/blanka.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Bodar';
+  src: url('/fonts/bodar.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/DMSans.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/InstrumentSerif.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Metro';
+  src: url('/fonts/Metro.otf') format('opentype');
+}
+
 
 @theme inline {
   --color-background: var(--background);
