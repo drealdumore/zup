@@ -140,7 +140,7 @@ export default function Home() {
 
       const titleSize = selectedFont === "Metro" ? 70 : 120;
       const nameSize = selectedFont === "Metro" ? 60 : 80;
-      
+
       ctx.font = `bold ${titleSize}px ${selectedFont}`;
       ctx.shadowColor = "rgba(0, 0, 0, 0.8)";
       ctx.shadowBlur = 15;
@@ -150,7 +150,8 @@ export default function Home() {
 
       if (userName.trim()) {
         ctx.font = `600 ${nameSize}px ${selectedFont}`;
-        const capitalizedName = userName.charAt(0).toUpperCase() + userName.slice(1).toLowerCase();
+        const capitalizedName =
+          userName.charAt(0).toUpperCase() + userName.slice(1).toLowerCase();
         ctx.fillText(capitalizedName, canvas.width / 2, canvas.height - 120);
       }
 
@@ -233,7 +234,7 @@ export default function Home() {
               {displayImages.map((image) => (
                 <Card
                   key={image.id}
-                  className={`cursor-pointer overflow-hidden transition-all hover:shadow-xl ${
+                  className={`cursor-pointer overflow-hidden transition-all duration-500 hover:shadow-2xl hover:scale-[1.02] hover:bg-white/20 ${
                     selectedImage?.id === image.id
                       ? "ring-2 ring-gray-400 shadow-2xl"
                       : ""
@@ -277,7 +278,7 @@ export default function Home() {
             <div className="space-y-4">
               <div>
                 <label className="text-xs sm:text-sm text-gray-800 font-semibold">
-                   Name
+                  Name
                 </label>
 
                 <input
@@ -306,10 +307,10 @@ export default function Home() {
                     <button
                       key={color.value}
                       onClick={() => setSelectedColor(color.value)}
-                      className={`w-10 h-10 rounded-full border-2 transition-all ${
+                      className={`w-10 h-10 rounded-full border-2 transition-all duration-200 hover:scale-105 ${
                         selectedColor === color.value
-                          ? "scale-110 shadow-lg  border border-gray-500"
-                          : "border-gray-300"
+                          ? "scale-110 shadow-lg border-gray-500"
+                          : "border-gray-200 hover:border-gray-300"
                       }`}
                       style={{ backgroundColor: color.value }}
                       title={color.name}
@@ -359,14 +360,28 @@ export default function Home() {
                 <canvas
                   ref={canvasRef}
                   className="w-full shadow-lg rounded-3xl bg-gray-50 border border-gray-200"
-                  style={{ aspectRatio: "4/5" }}
+                  style={{
+                    aspectRatio: "4/5",
+                  }}
                 />
                 <button
                   onClick={() => setSelectedImage(null)}
                   className="absolute top-3 right-3 w-7 h-7 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition-colors duration-200"
                   title="Cancel selection"
                 >
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opacity-70" aria-hidden="true">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="opacity-70"
+                    aria-hidden="true"
+                  >
                     <path d="M18 6 6 18"></path>
                     <path d="m6 6 12 12"></path>
                   </svg>

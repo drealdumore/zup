@@ -14,7 +14,7 @@ const variants = {
 export default function Button({ children, variant = 'primary', onClick, disabled }: ButtonProps) {
   return (
     <button
-      className={`inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-4 py-2 w-full h-10 sm:h-11 rounded-full text-sm sm:text-base ${variants[variant]}`}
+      className={`inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-4 py-2 w-full h-10 sm:h-11 rounded-full text-sm sm:text-base transition-all duration-500 hover:scale-105 hover:shadow-lg ${variants[variant]}`}
       onClick={onClick}
       disabled={disabled}
     >

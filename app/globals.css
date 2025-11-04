@@ -1,37 +1,36 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: 'Blanka';
-  src: url('/fonts/blanka.otf') format('opentype');
+  font-family: "Blanka";
+  src: url("/fonts/blanka.otf") format("opentype");
 }
 
 @font-face {
-  font-family: 'Bodar';
-  src: url('/fonts/bodar.otf') format('opentype');
+  font-family: "Bodar";
+  src: url("/fonts/bodar.otf") format("opentype");
 }
 
 @font-face {
-  font-family: 'DM Sans';
-  src: url('/fonts/DMSans.ttf') format('truetype');
+  font-family: "DM Sans";
+  src: url("/fonts/DMSans.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Instrument Serif';
-  src: url('/fonts/InstrumentSerif.ttf') format('truetype');
+  font-family: "Instrument Serif";
+  src: url("/fonts/InstrumentSerif.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Metro';
-  src: url('/fonts/Metro.otf') format('opentype');
+  font-family: "Metro";
+  src: url("/fonts/Metro.otf") format("opentype");
 }
-
 
 ::-webkit-scrollbar {
   width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #1a1a1a;
+  background: #eaeaea;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -42,7 +41,6 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #eaeaea;
 }
-
 
 @theme inline {
   --color-background: var(--background);
@@ -124,7 +122,6 @@
   --sidebar-ring: oklch(0.707 0.022 261.325);
 }
 
-
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -132,4 +129,18 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+body {
+  cursor: url(/cursor.png), auto;
+}
+
+
+img {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
 }
