@@ -170,7 +170,8 @@ export default function Home() {
 
     const canvas = canvasRef.current;
     const link = document.createElement("a");
-    link.download = `thank-you-card-${Date.now()}.png`;
+    const cleanName = userName.trim().toLowerCase();
+    link.download = `${cleanName}'s thank you card.png`;
     link.href = canvas.toDataURL("image/png");
     link.click();
   };
